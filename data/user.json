@@ -1,0 +1,4 @@
+{
+"valid": {"email": "it.qa@edot.id", "password": "it.QA2025"},
+"invalid": {"email": "bad", "password": "wrong"}
+}
